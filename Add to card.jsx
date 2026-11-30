@@ -7,3 +7,4 @@ export default function AddToCart({ cartCount }) {
     </div>
   );
 }
+export default AddToCart;
