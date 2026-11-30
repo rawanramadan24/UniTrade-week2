@@ -24,3 +24,4 @@ export default function SingleItem({ product, goBack, addToCart }) {
     </div>
   );
 }
+export default SingleItem;
