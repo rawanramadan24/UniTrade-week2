@@ -20,3 +20,4 @@ export default function ItemsList({ products, onSelectProduct }) {
     </div>
   );
 }
+export default ItemsList;
