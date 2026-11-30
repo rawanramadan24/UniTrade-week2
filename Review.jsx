@@ -40,4 +40,4 @@ export default function Reviews({ productReviews }) {
     </div>
   );
 }
-
+export default Reviews;
